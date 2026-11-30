@@ -26,4 +26,4 @@ Published by LearnersCare (https://learnerscare.com). Author: Syed Iftekhar-Ur-R
 
 ## Licence
 
-MIT (see LICENSE).
+Text in this repository: [CC BY 4.0](LICENSE). The course content itself is All Rights Reserved (LearnersCare LLC) and is not included in this repository. Citation details: [CITATION.cff](CITATION.cff).
